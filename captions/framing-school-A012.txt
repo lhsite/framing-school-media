@@ -1,0 +1,9 @@
+Advanced · Lesson 12: Stair stringer layout 🪜
+
+Every stair starts with the total rise. A 108" rise divided by 7 1/2" and rounded up gives 15 risers of 7.2" (about 7 3/16"), and 14 treads at 10" give 140" of run. Watch the framing square step up the stringer 15 times, then the drop: the bottom riser is cut short by the 1" tread so every step comes out the same.
+
+Try it: total rise 100", no riser over 7 1/2". How many risers, and how tall is each? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #stairs #stairstringer #stairbuilding #framingsquare #carpentry #carpenter #framer #constructionmath #framingschool
