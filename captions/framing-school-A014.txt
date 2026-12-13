@@ -1,0 +1,9 @@
+Advanced · Lesson 14: Arc offsets from the chord 📏
+
+Lay out an arch with just a tape: snap the chord, mark every 12" from the middle, and square up the offset at each mark: √(60² − x²) − 36. On a 96" chord with a 24" rise the offsets are 24", 22 13/16", 19", 12" and 0. Watch the tapes go up, the nails go in, the batten bend and the pencil trace the arch.
+
+Try it: same arch, 60" radius and 24" rise. What is the offset 30" from the middle? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #arches #archlayout #curvedwalls #layout #carpentry #carpenter #framer #constructionmath #framingschool
