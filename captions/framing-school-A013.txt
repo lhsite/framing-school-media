@@ -1,0 +1,9 @@
+Advanced · Lesson 13: Radius from chord and rise ⭕
+
+Know the width and the rise of an arch and you know its radius: R = ((chord ÷ 2)² + rise²) ÷ (2 × rise). A 96" arch that rises 24" has a 60" radius. Watch the right triangle hiding under the chord, the numbers, the 3-4-5 check and the trammel swing.
+
+Try it: an arch is 72" wide and rises 18". Is the radius A) 45" or B) 90"? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #arches #archframing #radius #trammel #carpentry #carpenter #framer #constructionmath #framingschool
