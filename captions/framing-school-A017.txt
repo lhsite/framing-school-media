@@ -1,0 +1,9 @@
+Advanced · Lesson 17: The ellipse under a sloped ceiling 🧵
+
+Put a round corner under a 13/12 ceiling and the top plate becomes an ellipse. Watch the five steps: the short half-axis stays 13 1/2", the long half-axis stretches to 19 7/8" (13 1/2 × 17.69 ÷ 12), the nails sit 14 5/8" from the centre (the rise of the roof over that run), a tape swung from the end of the short axis finds them, and a string and pencil trace the curve. On a construction calculator: 13 Inch Pitch, 13 1/2 Inch Run, then Rise and Diag. On the framing square, 12 and 13 measure 17 11/16" across.
+
+Try it: the inside curve has an 8" radius under the same 13/12 slope. How far from the centre do the nails go? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #carpentry #carpenter #framer #construction #ellipse #curvedwalls #roofframing #constructionmath #framingschool
