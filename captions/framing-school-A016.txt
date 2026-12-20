@@ -1,0 +1,9 @@
+Advanced · Lesson 16: Radius corner plates 🧭
+
+A round corner in a 2x6 wall is two arcs swung from one centre: 13 1/2" outside and 8" inside. Watch a trammel swing both arcs on plywood, the studs fan out at 0, 30, 60 and 90 degrees (12 and 6 15/16 on the framing square give the 30 degree line), and the outside curve worked out: 13 1/2 × π ÷ 2 = 21 3/16", or 27 Inch, Circ, 90, Arc, Arc on a construction calculator.
+
+Try it: a 2x4 round corner with a 12" outside radius. How long is the outside curve? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #carpentry #carpenter #framer #construction #radiuswall #curvedwalls #trammel #constructionmath #framingschool
