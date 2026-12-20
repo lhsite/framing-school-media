@@ -1,0 +1,9 @@
+Beginner · Lesson 17: Stair rise and run basics 🪜
+
+Every stair comes down to two numbers: rise is how far each step goes up, run is how far it goes forward. Watch the total rise measured from finished floor to finished floor (107 1/8", with the 3/4" finished floor shown at both levels), divided into 15 risers of 7 1/8", then 14 treads at 10" for 140" of total run. Three ways to get there: the Stair key on a construction calculator, any calculator, and 7 1/8 and 10 on the framing square.
+
+Try it: 13 risers at 7 1/2" with 10" treads. What are the total rise and the total run? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #carpentry #carpenter #framer #construction #stairs #stairbuilding #learncarpentry #constructionmath #framingschool
