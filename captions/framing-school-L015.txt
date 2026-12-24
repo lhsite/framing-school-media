@@ -1,6 +1,6 @@
 Beginner · Lesson 15: Header and cripple layout 🔨
 
-Every opening is framed from the same parts: king studs, trimmers, a header and cripples. Watch the plate get marked 19" each way from the centre of a 38" opening, the 41" header drop onto the trimmers, and the cut lengths: 81" trimmers and 2 3/8" cripples.
+Every opening is framed from the same parts: king studs, jack studs, a header and cripples. Watch the plate get marked 19" each way from the centre of a 38" opening, with an O for each jack and an X for each king. In a 9 ft wall the 41" header sits tight under the double top plate on 95 3/8" jacks, with 12 7/8" cripples below it.
 
 Try it: a 34" rough opening. How long is the header? Comment your answer.
 
