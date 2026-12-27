@@ -1,0 +1,9 @@
+Advanced · Lesson 18: Stud top cuts on a sloped radius corner 📏
+
+Four studs on a round corner under a 13/12 ceiling, and every top cut is its own. Watch for the one small triangle that finds them all: draw 13" along the stud line, and it climbs 6 1/2" up the slope and runs 11 1/4" across for the 30 degree stud. That makes the 5 1/2" face slope 6 1/2 in 12 and the 1 1/2" edge slope 11 1/4 in 12. Three ways to the numbers: 30 Pitch, 13 Inch Diag, then Rise and Run on a construction calculator, 13 × sin 30 and 13 × cos 30 on any calculator, and a framing square laid on the drawing.
+
+Try it: a stud at 45 degrees on the same corner. What do the face and the edge slope in 12? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #carpentry #carpenter #framer #construction #radiuswall #curvedwalls #compoundcut #constructionmath #framingschool
