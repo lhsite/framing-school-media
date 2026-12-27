@@ -1,0 +1,9 @@
+Beginner · Lesson 20: Parts of a circle: radius, chord and rise ⭕
+
+Every arch is a slice of a circle. Watch the radius run from the centre to the edge (30"), the chord cross the circle (48"), and the rise climb from the middle of the chord up to the curve. Then find the rise three ways: half the chord and the radius make a right triangle (24, 30 and 18), so 30 − 18 = 12"; 30 Inch Diag, 24 Inch Run, Rise on a construction calculator; and on the framing square at half scale, 12 on the body with 15 across lands on 9.
+
+Try it: radius 50", chord 80". What is the rise? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #carpentry #carpenter #framer #construction #arch #circle #learncarpentry #constructionmath #framingschool
