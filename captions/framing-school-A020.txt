@@ -1,0 +1,9 @@
+Advanced · Lesson 20: Unequal pitch hips and valleys 🔨
+
+A 6/12 roof with a 12/12 hip end: both sides climb to the same ridge, so the 6/12 side runs 12 feet and the 12/12 side runs 6. Watch the hip cross that 12 by 6 rectangle in plan, its run come out at 161", and its length at 176 3/8" (14'-8 3/8"). Three ways to the numbers: Run, Rise, Diag twice on a construction calculator, √(144² + 72² + 72²) on any calculator, and 6 and 12, then 6 and 13 7/16 on the framing square. Valleys follow the same steps.
+
+Try it: 8/12 main roof, 12 foot run, 12/12 hip end. How long is the hip? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #carpentry #carpenter #framer #construction #roofframing #hiproof #rafters #constructionmath #framingschool
