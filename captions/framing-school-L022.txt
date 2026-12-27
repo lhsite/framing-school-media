@@ -1,0 +1,9 @@
+Beginner · Lesson 22: Rafter length with the Diag key 🏠
+
+Every rafter is the long side of a right triangle: run goes level, rise goes plumb, and the rafter is the diagonal. Watch a 6/12 roof with a 12 foot run worked three ways: 6 Inch Pitch, 12 Feet Run, Diag on a construction calculator (13'-5"); 12 × 13.42 = 161" on any calculator; and 13.42 per foot of run on the framing square rafter table under 6. The length runs from the outside of the wall to the centre of the ridge.
+
+Try it: an 8/12 roof with a 10 foot run. How long is the rafter? Comment your answer.
+
+Follow @framing_school for Beginner and Advanced lessons every week.
+
+#framing #carpentry #carpenter #framer #construction #roofframing #rafters #learncarpentry #constructionmath #framingschool
