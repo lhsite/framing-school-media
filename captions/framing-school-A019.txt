@@ -1,6 +1,6 @@
 Advanced · Lesson 19: Sheathing pattern for a sloped radius corner 🪵
 
-Wrap sheathing around a round corner under a 13/12 ceiling and its top edge becomes a smooth curve. Watch the sheet unroll to its flat pattern: 21 3/16" wide, a level line, a station at each stud 7 1/16" apart, and the height at each station: 14 5/8" × the sine of the stud's angle, which gives 7 5/16" at 30 degrees and 12 11/16" at 60. Three ways to the numbers: 30 Pitch, 14 5/8 Inch Diag, Rise on a construction calculator, 14.625 × sin 30 on any calculator, and a 14 5/8" arc swung on the sheet with the framing square marking the angles.
+Wrap sheathing around a round corner under a 13/12 ceiling and its top edge becomes a smooth curve. Watch the sheet unroll to its flat pattern: 21 3/16" wide, a level line, and a station at each stud 7 1/16" apart. The height at each station is the stud's run up the slope × 13 ÷ 12: 6 3/4" of run gives 7 5/16" at 30 degrees, 11 11/16" gives 12 11/16" at 60, and the full 13 1/2" gives 14 5/8" at the high stud. Three ways to the run: 30 Pitch, 13 1/2 Inch Diag, Rise on a construction calculator (then 13 Inch Pitch, 6 3/4 Inch Run, Rise for the height), 13.5 × sin 30 on any calculator, and a framing square on a full-size drawing of the corner.
 
 Try it: same corner, same slope. How high is the curve at the 45 degree station? Comment your answer.
 
